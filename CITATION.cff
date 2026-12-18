@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use these results or scripts, please cite them as below."
+title: "NISAR (L band) vs Sentinel-1 (C band) over forests in France: clear-cuts and a forested landslide"
+type: software
+authors:
+  - family-names: Diallo
+    given-names: Mamadou Galy
+date-released: 2026-11-27
+license: Apache-2.0
+repository-code: "https://github.com/mamadou-g-diallo/nisar-s1-forest-france"
+keywords:
+  - NISAR
+  - Sentinel-1
+  - L band
+  - clear-cut detection
+  - InSAR coherence
+  - landslide
+  - ROSE-L
+references:
+  - type: software
+    title: "nisar-s1: NISAR L2 reading and L-band / C-band SAR comparison tools"
+    authors:
+      - family-names: Diallo
+        given-names: Mamadou Galy
+    version: 0.5.0
+    repository-code: "https://github.com/mamadou-g-diallo/nisar-s1"

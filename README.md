@@ -27,6 +27,23 @@ The same package runs two sister studies, so the three are reproducible with the
 [nisar-s1-mangroves-senegal](https://github.com/mamadou-g-diallo/nisar-s1-mangroves-senegal) (mangroves of the Saloum delta, Senegal) and
 [nisar-s1-budworm-canada](https://github.com/mamadou-g-diallo/nisar-s1-budworm-canada) (spruce budworm defoliation in Quebec, Canada).
 
+## Quick look
+
+Check that every `nisar_s1` name used by the scripts exists in the pinned release, then look at the
+clear-cut separability (AUC) of the Vosges site per acquisition geometry, as plotted on the poster:
+
+```console
+$ python tools/check_imports.py
+nisar_s1 0.5.0 from .../site-packages/nisar_s1/__init__.py
+267 imports checked
+$ column -s, -t poster/figures/f1_vosges.csv
+serie           coherence  d_gamma0_cross  persistence
+L A144 (mont.)  0.995      0.97            0.91
+L A72 (mont.)   0.915      0.941           0.882
+L D138 (desc.)  0.995      0.837           0.757
+C D139 (desc.)  0.74       0.905           0.742
+```
+
 ## Layout
 
 ```
@@ -57,6 +74,19 @@ paths are set in those files (`chemins.data_root`); set them to your own data fo
   (`tools/setup/create_netrc.sh`). Credentials are never versioned.
 - ESA SNAP 14 is only needed for the Sentinel-1 SLC steps (`tools/setup/test_gpt.sh` checks `gpt`). On a machine
   with about 8 GB of RAM, SNAP works on 2–3 bursts of one sub-swath.
+
+## Citation
+
+See [CITATION.cff](CITATION.cff). The version cited in the Vosges application is the tag `v1.0-vosges`;
+the Morvan replication is `v2.0-morvan`. Changes are listed in [ChangeLog](ChangeLog), and
+[CONTRIBUTING.md](CONTRIBUTING.md) explains how to report a problem.
+
+## Acknowledgements
+
+The clear-cut reference method follows the Irstea guide of Ose & Deshayes (2015). The training kit
+follows the structure of the NISAR GCOV kit of D. K. Pandey (Apache-2.0), without copying its code.
+Code development was assisted by an AI coding tool; site choices, references and the interpretation of
+the results are the author's.
 
 ## License
 

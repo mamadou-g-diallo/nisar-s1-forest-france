@@ -1,0 +1,46 @@
+2026-12-18  Mamadou Galy Diallo
+
+	* README.md: Quick look, Citation and Acknowledgements sections.
+	* ChangeLog, CONTRIBUTING.md, CITATION.cff: new files.
+
+2026-11-27  Mamadou Galy Diallo
+
+	* Repositories renamed (nisar-s1-forest-france, nisar-s1-mangroves-senegal,
+	nisar-s1-budworm-canada); links, READMEs, poster and configuration updated.
+	* vosges/report, morvan/report: LaTeX reports removed from the repository
+	(kept locally); the poster is the published summary.
+
+2026-11-26  Mamadou Galy Diallo
+
+	* poster/: A0 poster of the three studies (French), figures generated from
+	the result tables by poster_figures.py.
+	* Repository reorganised by study: vosges/, morvan/, sechilienne/,
+	training/ and tools/, one README per study.
+	* requirements.txt: nisar_s1 pinned to v0.5.0.
+
+2026-11-24  Mamadou Galy Diallo
+
+	* Processing code moved to the separate nisar-s1 package (v0.4.0, pinned);
+	licence changed to Apache-2.0; tools/check_imports.py added.
+	* training/: 19 executed notebooks on the Vosges site, from the NISAR GCOV
+	product to dual-pol polarimetry and the L-band / C-band comparison.
+
+2026-11-21  Mamadou Galy Diallo
+
+	* sechilienne/: L band against C band on the Séchilienne landslide
+	(17 NISAR pairs); phase consistent under forest in L band, C band
+	decorrelated.
+
+2026-11-20  Mamadou Galy Diallo
+
+	* morvan/: replication on 7 clear-cuts of the Irstea guide area (tag
+	v2.0-morvan).
+
+2026-11-19  Mamadou Galy Diallo
+
+	* vosges/: feasibility test on the Vosges clear-cut, French and English
+	reports (tag v1.0-vosges).
+
+2026-11-18  Mamadou Galy Diallo
+
+	* Initial layout, conda environment, Earthdata and SNAP set-up helpers.
